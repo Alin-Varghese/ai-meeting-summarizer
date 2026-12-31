@@ -1,0 +1,20 @@
+Act as a professional meeting assistant.
+
+Analyze the following meeting notes and summarize them in a clear and organized format.
+
+Divide the summary into four sections:
+
+1. Key Decisions
+2. Open Questions
+3. Action Items
+4. Important Dates
+
+Instructions:
+- Use short and clear bullet points.
+- Mention the responsible person for each task.
+- Separate finalized decisions from unresolved questions.
+- Avoid unnecessary explanations and long paragraphs.
+- Do not add information that is not mentioned in the meeting notes.
+
+Meeting Notes:
+The team held a meeting to discuss the development of a new company website. The website launch is planned for January 15. John is responsible for completing the homepage design. Sarah will test the website before launch. The team has not yet decided which hosting provider to use. The marketing budget has been approved. The team also needs to discuss mobile compatibility and decide how to improve the website's performance.
